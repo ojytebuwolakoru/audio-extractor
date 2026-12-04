@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Audio Extractor Demo",
+  "version": "0.1.0",
+  "description": "A clickable interface demo. It previews settings only and does not extract or process audio.",
+  "action": {
+    "default_title": "Audio Extractor Demo",
+    "default_popup": "popup.html"
+  }
+}

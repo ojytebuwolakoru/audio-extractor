@@ -6,8 +6,6 @@ Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gih
 
 [![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
 
-_The shared Audio Extractor workspace with a demo MP4 video and MP3 export settings._
-
 ## Choose an audio format
 
 The same video audio extractor offers three output choices. Your intended use helps determine which one to select.
